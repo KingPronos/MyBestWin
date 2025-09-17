@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyBestWin - Gagnez avec l'Expertise Futuriste</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400;700&display=swap');
+    body {
+      background: linear-gradient(135deg, #0f2027 0%, #2c5364 70%, #24243e 100%);
+      color: #f0f0f0;
+      font-family: 'Roboto', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 30px 5%;
+      background: rgba(20,30,60,0.7);
+      border-bottom: 1px solid #00ffb0;
+      box-shadow: 0 4px 24px 0 #002f2f66;
+    }
+    .logo {
+      font-family: 'Orbitron', Arial, sans-serif;
+      font-size: 2.8rem;
+      letter-spacing: 3px;
+      color: #00ffb0;
+      text-shadow: 0 0 15px #00ffb077, 0 0 40px #00ffd0aa;
+    }
+    nav a {
+      color: #00ffd0;
+      text-decoration: none;
+      margin-left: 30px;
+      font-size: 1.1rem;
+      transition: color .2s;
+    }
+    nav a:hover {
+      color: #ffed4e;
+    }
+    .hero {
+      text-align: center;
+      padding: 70px 10% 40px 10%;
+      background: linear-gradient(120deg, #00ffd0 0%, #22223b 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      -webkit-text-fill-color: transparent;
+      font-family: 'Orbitron', Arial, sans-serif;
+      font-size: 2.3rem;
+      font-weight: 700;
+      text-shadow: 0 0 24px #00ffd099;
+    }
+    .accroche {
+      color: #f0f0f0;
+      background: none;
+      text-shadow: 0 0 10px #00ffd077, 0 0 25px #00ffd044;
+      font-size: 1.25rem;
+      margin-bottom: 30px;
+    }
+    .cta-btn {
+      background: linear-gradient(90deg, #00ffb0, #ffe53b 90%);
+      color: #191970;
+      border: none;
+      border-radius: 40px;
+      padding: 18px 38px;
+      font-size: 1.3rem;
+      font-family: 'Orbitron', Arial, sans-serif;
+      cursor: pointer;
+      box-shadow: 0 0 30px #00ffd077, 0 0 20px #ffe53b77;
+      transition: transform .2s;
+      margin-bottom: 40px;
+    }
+    .cta-btn:hover {
+      transform: scale(1.06);
+      box-shadow: 0 0 40px #ffe53bdd, 0 0 60px #00ffd0aa;
+    }
+    .section {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: rgba(20,32,64,0.75);
+      border-radius: 20px;
+      box-shadow: 0 0 20px #00ffb033;
+      padding: 40px 30px;
+    }
+    .section-title {
+      font-family: 'Orbitron', Arial, sans-serif;
+      color: #ffed4e;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 16px #ffe53b88, 0 0 8px #00ffd044;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      justify-content: center;
+      margin-top: 25px;
+    }
+    .feature {
+      background: linear-gradient(120deg, #302b63 40%, #00ffb0 120%);
+      color: #191970;
+      border-radius: 14px;
+      padding: 32px 22px;
+      width: 270px;
+      min-height: 180px;
+      box-shadow: 0 0 25px #00ffd027;
+      text-align: center;
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 1.1rem;
+      transition: transform .18s;
+      position: relative;
+    }
+    .feature:hover {
+      transform: translateY(-6px) scale(1.035);
+      box-shadow: 0 0 45px #00ffd099;
+    }
+    .feature-icon {
+      font-size: 2.8rem;
+      margin-bottom: 12px;
+      color: #ffed4e;
+      text-shadow: 0 0 12px #ffed4e44, 0 0 30px #00ffd077;
+    }
+    footer {
+      background: #181c26;
+      color: #00ffd0;
+      text-align: center;
+      padding: 28px 10px 18px 10px;
+      font-size: 1rem;
+      letter-spacing: 1px;
+      border-top: 1px solid #00ffd0;
+      margin-top: 40px;
+    }
+    @media (max-width: 700px) {
+      .features { flex-direction: column; align-items: center; }
+      .section { padding: 20px 5px; }
+      header { flex-direction: column; gap: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MyBestWin</div>
+    <nav>
+      <a href="#expertise">Expertise</a>
+      <a href="#pourquoi">Pourquoi nous choisir</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <div class="hero">
+      Gagnez à la vitesse du futur <br> <span style="font-size:1.1rem;font-weight:400;">Football &amp; Intelligence Financière</span>
+    </div>
+    <div class="accroche">
+      Après <b>10 ans d’analyse</b> et de succès, MyBestWin vous propulse vers la victoire grâce à une expertise unique dans les paris sportifs foot.<br>
+      Transformez chaque pari en opportunité de gain, grâce à la technologie et aux statistiques.
+    </div>
+    <div style="text-align:center;">
+      <button class="cta-btn" onclick="window.location='#contact'">Prendre contact</button>
+    </div>
+    <section class="section" id="expertise">
+      <div class="section-title">Notre expertise</div>
+      <div class="features">
+        <div class="feature">
+          <div class="feature-icon">⚽</div>
+          <b>Analyse Football Avancée</b><br>
+          Statistiques, IA et expérience pour anticiper les résultats avec précision.
+        </div>
+        <div class="feature">
+          <div class="feature-icon">💰</div>
+          <b>Optimisation des gains</b><br>
+          Stratégies de gestion et maximisation des profits sur le long terme.
+        </div>
+        <div class="feature">
+          <div class="feature-icon">📈</div>
+          <b>Transparence &amp; résultats</b><br>
+          Bilan clair, historique des performances et retours clients.
+        </div>
+      </div>
+    </section>
+    <section class="section" id="pourquoi">
+      <div class="section-title">Pourquoi choisir MyBestWin ?</div>
+      <div class="features">
+        <div class="feature">
+          <div class="feature-icon">🛡️</div>
+          <b>Sécurité &amp; Fiabilité</b><br>
+          Système sécurisé et confidentialité garantie pour vos données et transactions.
+        </div>
+        <div class="feature">
+          <div class="feature-icon">👨‍💼</div>
+          <b>Accompagnement VIP</b><br>
+          Conseils personnalisés et suivi premium pour chaque membre.
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🌐</div>
+          <b>Communauté exclusive</b><br>
+          Rejoignez des passionnés de foot qui misent sur la réussite.
+        </div>
+      </div>
+    </section>
+    <section class="section" id="contact">
+      <div class="section-title">Contact</div>
+      <div style="text-align:center; font-size:1.12rem;">
+        <b>Email :</b> <a href="mailto:contact@mybestwin.com" style="color:#ffed4e;">contact@mybestwin.com</a><br>
+        <b>Instagram :</b> <a href="#" style="color:#00ffd0;">@mybestwin</a>
+        <br><br>
+        <span style="color:#ffe53b; font-size:1.15rem;">Prêt à gagner ? Contactez-nous !</span>
+      </div>
+    </section>
+  </main>
+  <footer>
+    © 2025 MyBestWin. Tous droits réservés. | Design futuriste foot & argent ⚡
+  </footer>
+</body>
+</html>
